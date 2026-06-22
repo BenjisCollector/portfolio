@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PPO from scratch — Yousef Qasem</title>
+<meta name="description" content="Proximal Policy Optimization built from first principles in PyTorch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@900&family=Tajawal:wght@500;700&family=IBM+Plex+Mono:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">yousef<b>.qasem</b></a>
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#projects" class="active">Projects</a>
+      <a href="../blog/index.html">Blog</a>
+    </div>
+  </div>
+</nav>
+<main class="wrap detail" style="padding-top:42px">
+  <a href="../index.html#projects" class="back">&#8592; Back to projects</a>
+  <h1>PPO from scratch</h1>
+  <p class="sub">Proximal Policy Optimization built from first principles in PyTorch.</p>
+  <div class="badges" style="margin-bottom:26px"><span class="badge lang">Python</span><span class="badge oss">open source</span></div>
+  <div class="detail-section"><h2>Problem</h2>
+<p>Most PPO code people reuse hides the parts that actually matter behind framework abstractions. The goal here was to implement PPO end to end with nothing hidden, so every component - advantage estimation, the policy objective, the value loss and the entropy term - is visible and correct.</p>
+  </div>
+  <div class="detail-section"><h2>Approach</h2>
+<ul><li>Generalised Advantage Estimation (GAE) computed with a backward pass over each trajectory, blending bias and variance through the lambda parameter.</li><li>The clipped surrogate objective, taking the minimum of the unclipped and clipped probability-ratio terms so a single update cannot move the policy too far.</li><li>A clipped value-function loss and an entropy bonus to keep exploration alive, combined into one scalar loss.</li><li>The standard PPO training loop: collect rollouts, compute advantages, then run several epochs of minibatch updates over the same batch.</li></ul>
+  </div>
+  <div class="detail-section"><h2>Tech</h2>
+<div class="techlist"><span class="badge">PyTorch</span><span class="badge">NumPy</span><span class="badge">Gymnasium</span><span class="badge">Python</span></div>
+  </div>
+  <div class="detail-section"><h2>Status</h2>
+<p>Shipped and open source. It doubles as the reference implementation behind my blog post on implementing PPO from scratch.</p>
+  </div>
+  <div class="detail-section"><h2>Links</h2>
+<div class="actions"><a class="det" href="https://github.com/BenjisCollector/ppo-from-scratch" target="_blank" rel="noopener">View on GitHub</a></div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    Yousef Qasem &middot; AI / ML Engineer &middot;
+    <a href="https://github.com/BenjisCollector" target="_blank" rel="noopener">GitHub</a> /
+    <a href="https://linkedin.com/in/yousefqasem" target="_blank" rel="noopener">LinkedIn</a> /
+    <a href="mailto:yqasem10@gmail.com">yqasem10@gmail.com</a>
+  </div>
+</footer>
+</body>
+</html>

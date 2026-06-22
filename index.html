@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yousef Qasem — Machine Learning &amp; Applied AI Engineer</title>
+<meta name="description" content="Yousef Qasem — Machine Learning and Applied AI Engineer. Reinforcement learning, agentic systems, and enterprise AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@900&family=Tajawal:wght@500;700&family=IBM+Plex+Mono:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">yousef<b>.qasem</b></a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="blog/index.html">Blog</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero wrap">
+  <div class="eyebrow">// AI / ML Engineer</div>
+  <h1>Yousef Qasem</h1>
+  <p class="role">Machine Learning &amp; Applied AI Engineer <span class="hl">|</span> RL, agentic systems, enterprise AI</p>
+  <p class="bio">I build reinforcement learning systems from scratch, ship agentic platforms on Claude and MCP, and help enterprises move AI from pilots into production. I also build Arabic-first AI products.</p>
+  <div class="links">
+    <a class="btn primary" href="https://github.com/BenjisCollector" target="_blank" rel="noopener">GitHub &#8599;</a>
+    <a class="btn" href="https://linkedin.com/in/yousefqasem" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+    <a class="btn" href="mailto:yqasem10@gmail.com">Email</a>
+    <a class="btn" href="https://instagram.com/yusufmufeed" target="_blank" rel="noopener">Instagram &#8599;</a>
+  </div>
+</header>
+
+<main class="wrap" id="projects">
+
+  <!-- RL -->
+  <section class="section">
+    <div class="section-head"><h2>Reinforcement Learning</h2><span class="tag">RL</span></div>
+    <div class="grid">
+
+      <article class="card">
+        <h3>PPO from scratch</h3>
+        <p class="desc">Proximal Policy Optimization implemented from first principles in PyTorch: GAE, the clipped surrogate objective, value loss and entropy bonus.</p>
+        <div class="badges"><span class="badge lang">Python</span><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/ppo-from-scratch" target="_blank" rel="noopener">GitHub</a><a class="det" href="projects/ppo-from-scratch.html">Details</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Multi-GPU PPO</h3>
+        <p class="desc">PPO scaled across multiple GPUs with PyTorch DistributedDataParallel and torchrun, with synchronised gradient updates and sharded rollout collection.</p>
+        <div class="badges"><span class="badge lang">Python</span><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/multi-gpu-ppo" target="_blank" rel="noopener">GitHub</a><a class="det" href="projects/multi-gpu-ppo.html">Details</a></div>
+      </article>
+
+      <article class="card">
+        <h3>ToolGym</h3>
+        <p class="desc">A Gymnasium environment for training and evaluating LLM tool use as a reinforcement learning problem - agentic RL with structured tool-call rewards.</p>
+        <div class="badges"><span class="badge lang">Python</span><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/toolgym" target="_blank" rel="noopener">GitHub</a><a class="det" href="projects/toolgym.html">Details</a></div>
+      </article>
+
+      <article class="card">
+        <h3>rust-env-hotpath</h3>
+        <p class="desc">Rust + PyO3 primitives for the RL hot path - return computation and a replay buffer exposed to Python, removing per-step overhead from training loops.</p>
+        <div class="badges"><span class="badge lang">Rust</span><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/rust-env-hotpath" target="_blank" rel="noopener">GitHub</a><a class="det" href="projects/rust-env-hotpath.html">Details</a></div>
+      </article>
+
+      <article class="card">
+        <h3>rl-eval-k3s</h3>
+        <p class="desc">A containerised ML evaluation service with FastAPI and Kubernetes (k3s) manifests - run policy evaluations as a scalable cluster workload.</p>
+        <div class="badges"><span class="badge lang">Python</span><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/rl-eval-k3s" target="_blank" rel="noopener">GitHub</a><a class="det" href="projects/rl-eval-k3s.html">Details</a></div>
+      </article>
+
+      <article class="card">
+        <h3>MSc dissertation: PPO study</h3>
+        <p class="desc">My MSc dissertation work on PPO - careful study of the algorithm, its implementation details and the design choices that actually move performance.</p>
+        <div class="badges"><span class="badge">research</span><span class="badge shipped">shipped</span></div>
+        <div class="actions"><a class="det" href="projects/ppo-dissertation.html">Details</a></div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Agentic & Claude / MCP -->
+  <section class="section">
+    <div class="section-head"><h2>Agentic &amp; Claude / MCP</h2><span class="tag">AGENTS</span></div>
+    <div class="grid">
+
+      <article class="card">
+        <h3>claude-fde-showcase</h3>
+        <p class="desc">A production-style Claude application: an MCP server, sub-agents and agent skills, built as a Forward Deployed Engineer reference for how to ship real Claude systems.</p>
+        <div class="badges"><span class="badge lang">Python</span><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/claude-fde-showcase" target="_blank" rel="noopener">GitHub</a><a class="det" href="projects/claude-fde-showcase.html">Details</a></div>
+      </article>
+
+      <article class="card">
+        <h3>mcp-arabic-toolkit</h3>
+        <p class="desc">An MCP server exposing Arabic text tools - normalisation, transliteration and dialect handling - so any MCP-aware model can process Arabic correctly.</p>
+        <div class="badges"><span class="badge lang">Python</span><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/mcp-arabic-toolkit" target="_blank" rel="noopener">GitHub</a><a class="det" href="projects/mcp-arabic-toolkit.html">Details</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Mission Control</h3>
+        <p class="desc">A 14-agent orchestration platform: mailbox-based messaging, persistent memory, MCP tools and human-in-the-loop control across a fleet of coordinating agents.</p>
+        <div class="badges"><span class="badge private">private / client</span></div>
+        <div class="actions"><a class="det" href="projects/mission-control.html">Details</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Mufeed pipeline</h3>
+        <p class="desc">An autonomous Arabic video pipeline - scripting, generation and assembly chained into an end-to-end agentic workflow that produces finished content.</p>
+        <div class="badges"><span class="badge private">private</span><span class="badge progress">in progress</span></div>
+        <div class="actions"><a class="det" href="projects/mufeed-pipeline.html">Details</a></div>
+      </article>
+
+      <article class="card">
+        <h3>hiring-agent</h3>
+        <p class="desc">An AI agent that evaluates and scores resumes against a role, with structured rubric-based judgements rather than a single opaque score.</p>
+        <div class="badges"><span class="badge lang">Python</span><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/hiring-agent" target="_blank" rel="noopener">GitHub</a></div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Enterprise AI & Adoption -->
+  <section class="section">
+    <div class="section-head"><h2>Enterprise AI &amp; Adoption</h2><span class="tag">ENTERPRISE</span></div>
+    <div class="grid">
+
+      <article class="card">
+        <h3>ASI Financial Analyst</h3>
+        <p class="desc">An Azure OpenAI natural-language-to-SQL analyst for a tier-1 GCC bank - lets analysts query enterprise data in plain language with governed, auditable SQL.</p>
+        <div class="badges"><span class="badge private">private / client</span></div>
+        <div class="actions"><a class="det" href="projects/asi-financial-analyst.html">Details</a></div>
+      </article>
+
+      <article class="card">
+        <h3>daleel</h3>
+        <p class="desc">Arabic Microsoft Teams transcript analytics on Azure OpenAI - turning meeting transcripts into searchable, summarised, action-oriented intelligence.</p>
+        <div class="badges"><span class="badge private">private / client</span></div>
+        <div class="actions"><a class="det" href="projects/daleel.html">Details</a></div>
+      </article>
+
+      <article class="card">
+        <h3>AI Adoption Playbook</h3>
+        <p class="desc">An enterprise AI-adoption playbook: framework, templates and a metrics dashboard for taking organisations from curiosity to measurable production use.</p>
+        <div class="badges"><span class="badge lang">Python</span><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/ai-adoption-playbook" target="_blank" rel="noopener">GitHub</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Enterprise adoption case study</h3>
+        <p class="desc">An anonymised enterprise AI-adoption case study with reusable templates - what actually changed behaviour, written up honestly.</p>
+        <div class="badges"><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/enterprise-ai-adoption-casestudy" target="_blank" rel="noopener">GitHub</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Arabic AI enablement</h3>
+        <p class="desc">An open-source bilingual Arabic AI-literacy curriculum - practical material for getting Arabic-speaking teams genuinely capable with AI.</p>
+        <div class="badges"><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/arabic-ai-enablement" target="_blank" rel="noopener">GitHub</a></div>
+      </article>
+
+      <article class="card">
+        <h3>OpenMed Arabic PII</h3>
+        <p class="desc">Arabic medical PII detection - identifying and protecting personally identifiable information in Arabic clinical text for safe downstream AI use.</p>
+        <div class="badges"><span class="badge progress">in progress</span></div>
+        <div class="actions"><a class="det" href="projects/openmed-arabic-pii.html">Details</a></div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Apps -->
+  <section class="section">
+    <div class="section-head"><h2>Apps</h2><span class="tag">APPS</span></div>
+    <div class="grid">
+
+      <article class="card">
+        <h3>Lugma / &#1604;&#1602;&#1605;&#1577;</h3>
+        <p class="desc">An Arabic food-AI app - meal understanding and guidance built Arabic-first, currently in active development.</p>
+        <div class="badges"><span class="badge private">private</span><span class="badge progress">in progress</span></div>
+        <div class="actions"><a class="det" href="projects/lugma.html">Details</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Dulab</h3>
+        <p class="desc">An Arabic modesty-fashion app built around a compositional Coverage Engine that reasons about garments and coverage. In active development.</p>
+        <div class="badges"><span class="badge private">private</span><span class="badge progress">in progress</span></div>
+        <div class="actions"><span class="badge">no public link</span></div>
+      </article>
+
+      <article class="card">
+        <h3>ShotIQ</h3>
+        <p class="desc">An on-device computer-vision basketball coach that analyses shooting form from video and gives feedback - all running on the phone.</p>
+        <div class="badges"><span class="badge private">private / client</span></div>
+        <div class="actions"><span class="badge">no public link</span></div>
+      </article>
+
+      <article class="card">
+        <h3>Reachox</h3>
+        <p class="desc">A Flutter IoT app connecting mobile to hardware - cross-platform control and monitoring for connected devices.</p>
+        <div class="badges"><span class="badge private">private / client</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/reachox-site" target="_blank" rel="noopener">Site repo</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Kimu video editor</h3>
+        <p class="desc">A creative copilot for video editing (TypeScript) - contributed work on a browser-based AI-assisted editing tool.</p>
+        <div class="badges"><span class="badge lang">TypeScript</span><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/videoeditor" target="_blank" rel="noopener">GitHub</a><a href="https://trykimu.com" target="_blank" rel="noopener">Live &#8599;</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Y-and-S (app locker)</h3>
+        <p class="desc">A free, open-source app locker (Swift) - lock apps behind an NFC tag or QR scan as an alternative to commercial focus tools.</p>
+        <div class="badges"><span class="badge lang">Swift</span><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/Y-and-S" target="_blank" rel="noopener">GitHub</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Nseet</h3>
+        <p class="desc">App site, pages and examples for Nseet - landing page, privacy policy and support material for the product.</p>
+        <div class="badges"><span class="badge lang">HTML</span><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/nseet-site" target="_blank" rel="noopener">Site</a><a href="https://github.com/BenjisCollector/nseet-pages" target="_blank" rel="noopener">Pages</a></div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Open Source & Tools -->
+  <section class="section">
+    <div class="section-head"><h2>Open Source &amp; Tools</h2><span class="tag">TOOLS</span></div>
+    <div class="grid">
+
+      <article class="card">
+        <h3>cryosave</h3>
+        <p class="desc">Save and restore Claude Code terminal sessions - window positions, tabs, SSH connections, models and conversations. One click to freeze before shutdown, one to restore.</p>
+        <div class="badges"><span class="badge lang">PowerShell</span><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/cryosave" target="_blank" rel="noopener">GitHub</a></div>
+      </article>
+
+      <article class="card">
+        <h3>mufeed-magnets</h3>
+        <p class="desc">A small set of lead-magnet pages (HTML) for the Mufeed brand - lightweight, self-contained marketing assets.</p>
+        <div class="badges"><span class="badge lang">HTML</span><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/mufeed-magnets" target="_blank" rel="noopener">GitHub</a></div>
+      </article>
+
+      <article class="card">
+        <h3>AI-Trading</h3>
+        <p class="desc">Exploratory notebooks on machine learning applied to trading signals - feature engineering and model experiments in Jupyter.</p>
+        <div class="badges"><span class="badge lang">Jupyter</span><span class="badge oss">open source</span></div>
+        <div class="actions"><a href="https://github.com/BenjisCollector/AI-Trading" target="_blank" rel="noopener">GitHub</a></div>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    Yousef Qasem &middot; AI / ML Engineer &middot;
+    <a href="https://github.com/BenjisCollector" target="_blank" rel="noopener">GitHub</a> /
+    <a href="https://linkedin.com/in/yousefqasem" target="_blank" rel="noopener">LinkedIn</a> /
+    <a href="mailto:yqasem10@gmail.com">yqasem10@gmail.com</a>
+  </div>
+</footer>
+</body>
+</html>
